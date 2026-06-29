@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Stable-background-constrained weak-signal protection and selective noise suppression for landslide and rockfall DAS monitoring"
+message: "If you use this code or derived data, please cite the associated manuscript and Zenodo DOI."
+type: software
+authors:
+  - family-names: "Author"
+    given-names: "To be updated"
+repository-code: "https://github.com/USERNAME/REPOSITORY"
+doi: "10.5281/zenodo.TO_BE_ASSIGNED"
+date-released: "2026-06-29"
+license: "MIT"
